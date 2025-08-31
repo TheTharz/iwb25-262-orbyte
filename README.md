@@ -23,6 +23,35 @@ The application follows a microservices architecture with the following componen
 - **Reward Service**: Loyalty program and rewards management
 - **Notification Service**: Real-time notifications and messaging
 
+## How We Used Ballerina
+
+We utilized Ballerina extensively for **microservices orchestration, API integration, cloud-native development, and event-driven architecture** to create a seamless, scalable, and maintainable bike rental ecosystem. Ballerina's built-in cloud connectors, type-safe data binding, and native support for distributed systems simplified the complexity of managing inter-service communication, data persistence, and real-time event processing across our entire platform.
+
+## Ballerina Packages and Libraries Used
+
+Our E-Bike Rental System leverages numerous Ballerina packages to implement comprehensive functionality:
+
+### Core Ballerina Libraries
+
+- **`ballerina/http`**: RESTful API development and HTTP client/server implementation
+- **`ballerina/websocket`**: Real-time communication for live tracking and notifications
+- **`ballerina/jwt`**: JWT token issuance, validation, and authentication
+- **`ballerina/crypto`**: Password hashing and cryptographic operations
+- **`ballerina/log`**: Structured logging and observability
+- **`ballerina/time`**: Time and date operations for scheduling and timestamps
+- **`ballerina/uuid`**: Unique identifier generation for entities
+- **`ballerina/sql`**: SQL query building and database operations
+- **`ballerina/persist`**: ORM-like data persistence layer
+- **`ballerina/io`**: Input/output operations and data streaming
+
+### External Connectors (ballerinax)
+
+- **`ballerinax/kafka`**: Apache Kafka integration for event-driven architecture
+- **`ballerinax/postgresql`**: PostgreSQL database connectivity and operations
+- **`ballerinax/mongodb`**: MongoDB integration for document storage
+- **`ballerinax/stripe`**: Stripe payment processing integration
+- **`ballerinax/persist.sql`**: SQL persistence layer implementation
+
 ### Frontend Application (React + TypeScript)
 
 - Modern web interface built with Vite and TailwindCSS

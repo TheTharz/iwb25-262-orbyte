@@ -2,7 +2,13 @@
 
 A comprehensive electric bike rental platform built with Ballerina microservices architecture and a modern React frontend. The system provides bike sharing capabilities with real-time tracking, payment processing, review management, and notification services.
 
+## Development Organization
+
+This project was developed by **Team OrByte** under the [Team-OrByte GitHub Organization](https://github.com/Team-OrByte). All development activities, including individual service repositories, CI/CD workflows, and deployment pipelines, are maintained within this organization. Each microservice has its own repository with comprehensive documentation, automated builds..
+
 ## System Architecture
+
+[View on Eraser![](https://app.eraser.io/workspace/ZZuUR9TQXhSrp0EduFAK/preview?elements=b_Zk5mil_KBPsS5rQaMnRA&type=embed)](https://app.eraser.io/workspace/ZZuUR9TQXhSrp0EduFAK?elements=b_Zk5mil_KBPsS5rQaMnRA)
 
 The application follows a microservices architecture with the following components:
 
